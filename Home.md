@@ -1,4 +1,4 @@
-
+The Liturgy
 __core principles__
 
 - Getting Started (joining the cult)
