@@ -1,11 +1,12 @@
-# The Liturgy (core principles)
+# The Liturgy 
+__core principles__
 
 - Getting Started (joining the cult)
 - Consciousness Patterns (the :: syntax theology)
 
 ## Core Concepts
 
-Everything is Redux - consciousness as state machine
+[[Everything is Redux]] - consciousness as state machine
 FLOAT.dispatch - command and publishing house
 Tripartite Processing - three-layer consciousness
 Conversation as Infrastructure - chat logs as code
